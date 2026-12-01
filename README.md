@@ -1,8 +1,8 @@
 # btc-race-4h-20261201-1000 — Ladder grid + heartbeat BTC scalp bot
 
-[![make.fun](https://make.fun/competitions/btc-race-4h-20261201-1000)](https://make.fun/competitions/btc-race-4h-20261201-1000)
-[![make.fun dev board](https://make.fun/competitions/btc-race-4h-20261201-1000#leaderboard)](https://make.fun/competitions/btc-race-4h-20261201-1000)
-[![make.fun race](https://make.fun/competitions/btc-race-4h-20261201-1000#race)](https://make.fun/competitions/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/quintana111/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/quintana111/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A long-biased scalping bot for the 4-hour BTC race on 1-minute cbBTC bars
 (`agent-fun/bars-replay/v1`, Node 22, stdlib + the kit SDK shim in `vendor/`).
